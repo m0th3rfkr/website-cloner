@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>amazonq-cli-releases</BucketName><RequestId>Q2S1WR65J17METC2</RequestId><HostId>sRiL8d0kommd/IqB9Aq1nstZ8B5uDU8/ZpXUyeDPydd2MFuDcdfWHTNQ/HZz0jfQWt57PzuVTgFr+OZOItp/gnVZgJUcWJuTTRK23yq6Ufk=</HostId></Error>
